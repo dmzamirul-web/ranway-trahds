@@ -9,7 +9,6 @@ class Controller extends GetxController {
   void decrement() {
     if(count.value>0){
       count.value--;
-
     };
   }
 
